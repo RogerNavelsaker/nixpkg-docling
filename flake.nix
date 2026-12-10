@@ -38,7 +38,7 @@
     };
 
     docling-serve-src = {
-      url = "github:docling-project/docling-serve/c70f4d5fa6971fe64be7988c767c386b198ba000";
+      url = "github:docling-project/docling-serve/4ad06c1cfcaec5a0a73a8c3dc1dd49b1a0f1f76d";
       flake = false;
     };
   };
@@ -56,8 +56,8 @@
       system = "x86_64-linux";
       pkgs = nixpkgs.legacyPackages.${system};
       lib = nixpkgs.lib;
-      version = "1.41.0";
-      revision = "c70f4d5fa6971fe64be7988c767c386b198ba000";
+      version = "1.42.0";
+      revision = "4ad06c1cfcaec5a0a73a8c3dc1dd49b1a0f1f76d";
       python = pkgs.python313;
 
       workspace = uv2nix.lib.workspace.loadWorkspace { workspaceRoot = docling-serve-src; };
@@ -101,7 +101,7 @@
 import importlib.metadata as metadata
 import importlib.util
 
-assert metadata.version("docling-serve") == "1.41.0"
+assert metadata.version("docling-serve") == "1.42.0"
 for name in ("docling_core", "docling_jobkit", "docling", "docling_serve", "torch", "torchvision"):
     assert importlib.util.find_spec(name), name
 assert importlib.util.find_spec("saxonche") is None
