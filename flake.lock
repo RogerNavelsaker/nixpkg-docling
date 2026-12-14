@@ -3,17 +3,17 @@
     "docling-serve-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796923138,
-        "narHash": "sha256-KMYJxywKq4fdK+QRfGtHb5vQO7/+ZB5/empmE4vKD7Y=",
+        "lastModified": 1797255531,
+        "narHash": "sha256-7cRYXGMiH3vGzhU4YH0L+RSL+rsao+IgRUQ1kMhQbwA=",
         "owner": "docling-project",
         "repo": "docling-serve",
-        "rev": "4ad06c1cfcaec5a0a73a8c3dc1dd49b1a0f1f76d",
+        "rev": "3f20a08e030e5ba8884988fcb5e0f6ff29f80818",
         "type": "github"
       },
       "original": {
         "owner": "docling-project",
         "repo": "docling-serve",
-        "rev": "4ad06c1cfcaec5a0a73a8c3dc1dd49b1a0f1f76d",
+        "rev": "3f20a08e030e5ba8884988fcb5e0f6ff29f80818",
         "type": "github"
       }
     },
